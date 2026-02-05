@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Just Saying Hi 🙂</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffe6ee, #fff5f8);
+      font-family: "Arial", sans-serif;
+      text-align: center;
+      padding: 80px 20px;
+      color: #444;
+    }
+    h1 {
+      color: #e91e63;
+      font-size: 36px;
+    }
+    p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+    .note {
+      font-size: 14px;
+      color: #888;
+      margin-top: 40px;
+    }
+    .emoji {
+      font-size: 28px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hey 🙂</h1>
+
+  <p>
+    This is <strong>not</strong> a Valentine invitation.
+  </p>
+
+  <p>
+    Just a small pause in the noise to say that  
+    some people don’t disappear from memory —
+    even when life moves on.
+  </p>
+
+  <p>
+    No expectations. No hidden meaning.  
+    Just honesty, and maybe a small smile.
+  </p>
+
+  <div class="emoji">😄💛</div>
+
+  <p class="note">
+    That’s all. Hope you’re doing okay.
+  </p>
+
+</body>
+</html>
